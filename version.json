@@ -1,7 +1,7 @@
 {
-  "version": "1.6.4",
-  "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.6.4/BillingAgent_Setup_v1.6.4.exe",
-  "sha256": "9b81cc8a639840ad2e2e6ba53d89adac5093f235fc56fdc56c6c0791b9472d20",
-  "notes": "Corrige un caso silencioso donde compras exentas de IVA (intereses bancarios, seguros sin IVA) aprobadas desde la revisión manual quedaban en el libro con monto $0, aunque el total del documento fuera correcto. El formulario de revisión ahora tiene un campo para el monto exento, un monto ya cargado se clasifica solo en gravado o exento, y una aprobación sin datos suficientes se rechaza con el motivo exacto en vez de guardarse en $0 en silencio. Tus datos y documentos permanecen intactos.",
-  "published": "2026-07-27"
+  "version": "1.7.0",
+  "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.7.0/BillingAgent_Setup_v1.7.0.exe",
+  "sha256": "11b180f25c0151b5b79826d24430bf3f186649d63c1bf4416b78b0a41fc5f055",
+  "notes": "Activa la lectura de PDFs escaneados en español, así que una factura que llega como imagen ya no queda fuera del libro. Incorpora los esquemas oficiales de DTE de Hacienda: un JSON con formato no soportado se identifica como tal en vez de reportarse como archivo faltante. Agrega respaldo local del perfil con manifiesto verificable y copia consistente de la base de datos. Tus datos y documentos permanecen intactos.",
+  "published": "2026-09-10"
 }
