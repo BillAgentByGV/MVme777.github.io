@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.7.0/BillingAgent_Setup_v1.7.0.exe",
-  "sha256": "11b180f25c0151b5b79826d24430bf3f186649d63c1bf4416b78b0a41fc5f055",
-  "notes": "Activa la lectura de PDFs escaneados en español, así que una factura que llega como imagen ya no queda fuera del libro. Incorpora los esquemas oficiales de DTE de Hacienda: un JSON con formato no soportado se identifica como tal en vez de reportarse como archivo faltante. Agrega respaldo local del perfil con manifiesto verificable y copia consistente de la base de datos. Tus datos y documentos permanecen intactos.",
-  "published": "2026-09-10"
+    "version":  "1.7.1",
+    "url":  "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.7.1/BillingAgent_Setup_v1.7.1.exe",
+    "sha256":  "c72f471b8b30daa8a52262cff75633b0740fb143f429c50096bd3db9fb8aa364",
+    "notes":  "Corrige la versiÃ³n 1.7.0: los PDF escaneados ahora sÃ­ se leen con OCR en espaÃ±ol al revisarlos desde la consola, y si no se pudo aplicar se marcan como lectura incompleta. Arregla mensajes que mostraban caracteres rotos en lugar de acentos. El primer Procesar de un cliente nuevo ya no se detiene con un error cuando el mes todavÃ­a no tiene documentos. Al desinstalar, solo se elimina la tarea programada que pertenece a esa instalaciÃ³n. Tus datos y documentos permanecen intactos.",
+    "published":  "2026-09-11"
 }
