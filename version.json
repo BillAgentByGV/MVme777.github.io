@@ -1,7 +1,7 @@
 {
-    "version":  "1.7.1",
-    "url":  "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.7.1/BillingAgent_Setup_v1.7.1.exe",
-    "sha256":  "c72f471b8b30daa8a52262cff75633b0740fb143f429c50096bd3db9fb8aa364",
-    "notes":  "Corrige la versiÃ³n 1.7.0: los PDF escaneados ahora sÃ­ se leen con OCR en espaÃ±ol al revisarlos desde la consola, y si no se pudo aplicar se marcan como lectura incompleta. Arregla mensajes que mostraban caracteres rotos en lugar de acentos. El primer Procesar de un cliente nuevo ya no se detiene con un error cuando el mes todavÃ­a no tiene documentos. Al desinstalar, solo se elimina la tarea programada que pertenece a esa instalaciÃ³n. Tus datos y documentos permanecen intactos.",
-    "published":  "2026-09-11"
+    "version": "1.8.0",
+    "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.8.0/BillingAgent_Setup_v1.8.0.exe",
+    "sha256": "fd97e09ac4f23672bec412b51cdf91ec1290b29bb068654c4c33b502ef4c6db3",
+    "notes": "Nuevo lector de documentos: separa solo lo que no es factura (recibos, cartas, estados de cuenta) y lo deja a la vista sin pedirte decisi\u00f3n. Si una factura electr\u00f3nica viene con datos extra del proveedor, se confirma con Hacienda y entra sola. Los avisos de factura por correo sin archivo se verifican en Hacienda. Tus datos y documentos permanecen intactos.",
+    "published": "2026-10-26"
 }
